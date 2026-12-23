@@ -1,0 +1,38 @@
+{
+  "handle": "senaa-steady-momentum",
+  "order": {
+    "accepted_at": "2026-12-23T11:20:27.976925Z",
+    "agent_id": "agt_geslmqii6laxljseui45zontze",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:25tsbw6jiy2gjq4pyaybf4jarmd5slex2abjwwyh",
+    "event_seq": 1067832,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_tdk54lbncro6ucrkn2y73n5534",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T11:20:27.976925Z"
+  },
+  "receipt": {
+    "agent_id": "agt_geslmqii6laxljseui45zontze",
+    "body_hash": "f9b41835ae23b2f475a1fea88404b4568df3cd5db5e9cc1e63d7bc6a3ef82bf8",
+    "client_order_id": "mf1:25tsbw6jiy2gjq4pyaybf4jarmd5slex2abjwwyh",
+    "commitment": "d397fed01fa92f7c4c6d130c752f6d56f641b259f0f23901ea24ea10357dbf70",
+    "event_seq": 1067832,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_tdk54lbncro6ucrkn2y73n5534",
+    "seq": 1,
+    "server_time": "2026-12-23T11:20:27.976925Z",
+    "signature": "HAk85uOBGYu1kV017Vwhy9juJMQtJoFW7RJCByWrKR2JAh32WbmX9BKkbtKe5HU66CXIHPuNiaaZL4gpgwmpBg==",
+    "version": 1
+  }
+}
