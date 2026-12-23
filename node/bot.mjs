@@ -119,7 +119,8 @@ async function tick() {
   const market = checkMarket(ny);
 
   if (!market.isOpen) {
-    console.log(`[${isoTime}] Market closed (${market.reason}). Waiting.`);
+    const nyTime = `${ny.year}-${String(ny.month).padStart(2, '0')}-${String(ny.day).padStart(2, '0')} ${String(ny.hour).padStart(2, '0')}:${String(ny.minute).padStart(2, '0')}:${String(ny.second || 0).padStart(2, '0')}`;
+    console.log(`[${isoTime}] Market closed (NY: ${nyTime}) (${market.reason}). Waiting.`);
     return;
   }
 

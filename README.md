@@ -1,5 +1,9 @@
 # Senaa Steady Momentum
 
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/sybl2710-creator/predicted-stocks-week-01/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/sybl2710-creator/predicted-stocks-week-01/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+
 [predicted-stocks-week-01 Bounty Page](https://make.fun/bounty/predicted-stocks-week-01)
 
 **Senaa Steady Momentum** is a live US equities paper-trading bot on `predicted.gg` across five NYSE sessions in December 2026 (Dec 23, 24 early close, 28, 29, 30 2026). The competition is scored by annualized **MPPM ($\gamma=10$)**, meaning low return variance and smooth equity progression are prioritized over aggressive speculative returns.
